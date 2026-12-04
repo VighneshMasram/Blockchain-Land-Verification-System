@@ -1,0 +1,29 @@
+# Node
+**/node_modules/
+**/dist/
+
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+
+# Environment
+**/.env
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads
+uploads/
+
+# Hardhat
+**/artifacts/
+**/cache/
+
+# Build
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/

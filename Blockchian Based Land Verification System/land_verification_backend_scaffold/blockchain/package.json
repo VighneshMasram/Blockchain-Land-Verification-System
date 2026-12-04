@@ -1,0 +1,14 @@
+{
+  "name": "land-verification-blockchain",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "hardhat build",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.0",
+    "dotenv": "^18.0.5",
+    "hardhat": "^3.18.1"
+  }
+}

@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt>=4.0,<4.1
+python-multipart
+web3>=6.0,<8.0
+qrcode>=7.4,<9
+reportlab>=4.0,<5
+boto3>=1.34,<2
